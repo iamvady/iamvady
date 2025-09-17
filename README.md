@@ -1,3 +1,4 @@
+<!-- 
 <h1 align="center">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.herokuapp.com/?lines=Hello,+There!+👋;This+is+Van+Duy....;Nice+to+meet+you!&center=true&size=30">
@@ -59,6 +60,7 @@
 <p>
   <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=LeDuy0806&theme=algolia" alt="LeDuy0806" />
 </p>
+-->
 
 ---
 
