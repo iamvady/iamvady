@@ -4,7 +4,7 @@
   </a>
 </h1>
 
-<!-- ![](https://komarev.com/ghpvc/?username=LeDuy0806&color=brightgreen)
+<!-- ![](https://komarev.com/ghpvc/?username=vadyle&color=brightgreen)
 
 - 🔭 Focusing on FullStack (Frontend + Backend + DevOps).😎
 - 🌱 Trying to become an expert in Fullstack development ❤
@@ -54,10 +54,10 @@
 ### My Github Stats:
 
 <p>
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=LeDuy0806&show_icons=true&include_all_commits=true&theme=algolia&hide_border=true" alt="Abu Said's GitHub status" />
+  <img align="center" src="https://github-readme-stats.vercel.app/api?username=vadyle&show_icons=true&include_all_commits=true&theme=algolia&hide_border=true" alt="Abu Said's GitHub status" />
 </p>
 <p>
-  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=LeDuy0806&theme=algolia" alt="LeDuy0806" />
+  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=vadyle&theme=algolia" alt="vadyle" />
 </p>
 
 
@@ -65,7 +65,7 @@
 
 ### Top Usage Languages:
 
-<img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeDuy0806&layout=compact&theme=algolia&hide_border=true&&langs_count=10" />
+<img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vadyle&layout=compact&theme=algolia&hide_border=true&&langs_count=10" />
 
 ---
 -->
