@@ -54,7 +54,7 @@
 ### My Github Stats:
 
 <p>
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=vadyle&show_icons=true&include_all_commits=true&theme=algolia&hide_border=true" alt="Abu Said's GitHub status" />
+  <img align="center" src="https://github-readme-stats.vercel.app/api?username=vadyle&show_icons=true&include_all_commits=true&theme=algolia&hide_border=true" alt="Lê Văn Duy's GitHub stats" />
 </p>
 <p>
   <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=vadyle&theme=algolia" alt="vadyle" />
