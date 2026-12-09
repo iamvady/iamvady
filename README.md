@@ -4,7 +4,7 @@
   </a>
 </h1>
 
-<!-- ![](https://komarev.com/ghpvc/?username=vadyle&color=brightgreen)
+<!-- ![](https://komarev.com/ghpvc/?username=iamvady&color=brightgreen)
 
 - 🔭 Focusing on FullStack (Frontend + Backend + DevOps).😎
 - 🌱 Trying to become an expert in Fullstack development ❤
@@ -17,7 +17,7 @@
 ### Connect With Me:
 
 [![Facebook Badge](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/imyady86/)
-[![Linkedin Badge](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mixiyady86/) [![Instagram Badge](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_imyady_/)
+[![Linkedin Badge](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/iamvady/) [![Instagram Badge](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_imyady_/)
 [![Twitter Badge](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/mixiyady86)
 [![Mail Badge](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lvduy.dev@gmail.com)
 
@@ -54,10 +54,10 @@
 ### My Github Stats:
 
 <p>
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=vadyle&show_icons=true&include_all_commits=true&theme=algolia&hide_border=true" alt="Lê Văn Duy's GitHub stats" />
+  <img align="center" src="https://github-readme-stats.vercel.app/api?username=iamvady&show_icons=true&include_all_commits=true&theme=algolia&hide_border=true" alt="Lê Văn Duy's GitHub stats" />
 </p>
 <p>
-  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=vadyle&theme=algolia" alt="vadyle" />
+  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=iamvady&theme=algolia" alt="Lê Văn Duy's GitHub streak" />
 </p>
 
 
@@ -65,7 +65,7 @@
 
 ### Top Usage Languages:
 
-<img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vadyle&layout=compact&theme=algolia&hide_border=true&&langs_count=10" />
+<img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamvady&layout=compact&theme=algolia&hide_border=true&&langs_count=10" />
 
 ---
 -->
